@@ -1,6 +1,6 @@
 {
-  "aggiornato_utc": "2026-12-27T09:22:29Z",
-  "aggiornato_locale": "27/12/2026 10:22",
+  "aggiornato_utc": "2026-12-27T16:35:03Z",
+  "aggiornato_locale": "27/12/2026 17:35",
   "centro": {
     "nome": "Curtarolo",
     "lat": 45.5197,
@@ -19,11 +19,11 @@
       "distanza_km": 6.8,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt329-stazione-meteorologica-di-campodarsego",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:00:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:00",
+      "ultimo_rilevamento_utc": "2026-12-27T16:00:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:00",
       "temperatura": {
-        "attuale": 1.4,
-        "max": 2.3,
+        "attuale": 5.0,
+        "max": 5.0,
         "min": 0.6
       },
       "umidita": {
@@ -43,10 +43,10 @@
         "intensita_max_oggi_mm_h": null
       },
       "vento": {
-        "velocita_kmh": 1.4,
+        "velocita_kmh": 5.0,
         "direzione": "W",
         "raffica_kmh": null,
-        "media_kmh": 4.8
+        "media_kmh": 4.4
       },
       "sensori_non_a_norma": [
         "Pressione"
@@ -62,11 +62,11 @@
       "distanza_km": 10.1,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt406-stazione-meteorologica-di-padova-monta",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:13:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:13",
+      "ultimo_rilevamento_utc": "2026-12-27T16:28:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:28",
       "temperatura": {
-        "attuale": 1.5,
-        "max": 2.8,
+        "attuale": 4.9,
+        "max": 4.9,
         "min": 0.8
       },
       "umidita": {
@@ -75,21 +75,21 @@
         "min": 98.0
       },
       "pressione": {
-        "attuale": 1017.5,
+        "attuale": 1015.8,
         "max": 1023.9,
-        "min": 1017.5
+        "min": 1014.9
       },
-      "rugiada": 1.4,
+      "rugiada": 4.8,
       "pioggia": {
-        "oggi_mm": 0.0,
+        "oggi_mm": 0.2,
         "intensita_mm_h": 0.0,
         "intensita_max_oggi_mm_h": 0.0
       },
       "vento": {
         "velocita_kmh": 1.4,
-        "direzione": "WNW",
+        "direzione": "W",
         "raffica_kmh": 11.2,
-        "media_kmh": 1.8
+        "media_kmh": 1.6
       },
       "sensori_non_a_norma": [],
       "dato_recente": true
@@ -103,11 +103,11 @@
       "distanza_km": 10.3,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt191-stazione-meteorologica-di-mestrino",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:02:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:02",
+      "ultimo_rilevamento_utc": "2026-12-27T16:17:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:17",
       "temperatura": {
-        "attuale": 1.2,
-        "max": 2.7,
+        "attuale": 4.9,
+        "max": 5.0,
         "min": 0.8
       },
       "umidita": {
@@ -116,11 +116,11 @@
         "min": 96.0
       },
       "pressione": {
-        "attuale": 1018.7,
+        "attuale": 1016.9,
         "max": 1025.2,
-        "min": 1018.6
+        "min": 1016.1
       },
-      "rugiada": 0.7,
+      "rugiada": 4.5,
       "pioggia": {
         "oggi_mm": 0.2,
         "intensita_mm_h": 0.0,
@@ -130,7 +130,7 @@
         "velocita_kmh": 0.0,
         "direzione": "SW",
         "raffica_kmh": 14.5,
-        "media_kmh": 3.3
+        "media_kmh": 2.4
       },
       "sensori_non_a_norma": [],
       "dato_recente": true
@@ -144,11 +144,11 @@
       "distanza_km": 10.5,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt356-stazione-meteorologica-di-via-caltana-ovest",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:05:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:05",
+      "ultimo_rilevamento_utc": "2026-12-27T16:15:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:15",
       "temperatura": {
-        "attuale": 1.3,
-        "max": 2.6,
+        "attuale": 5.0,
+        "max": 5.0,
         "min": 0.5
       },
       "umidita": {
@@ -157,21 +157,21 @@
         "min": 99.0
       },
       "pressione": {
-        "attuale": 1016.9,
+        "attuale": 1015.1,
         "max": 1023.3,
-        "min": 1016.9
+        "min": 1014.3
       },
-      "rugiada": 1.3,
+      "rugiada": 5.0,
       "pioggia": {
         "oggi_mm": 0.2,
         "intensita_mm_h": 0.0,
         "intensita_max_oggi_mm_h": 0.0
       },
       "vento": {
-        "velocita_kmh": 0.0,
-        "direzione": "NNW",
+        "velocita_kmh": 1.6,
+        "direzione": "NW",
         "raffica_kmh": 9.7,
-        "media_kmh": 1.3
+        "media_kmh": 1.1
       },
       "sensori_non_a_norma": [],
       "dato_recente": true
@@ -185,24 +185,24 @@
       "distanza_km": 11.0,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt706-stazione-meteorologica-di-arcella-via-ticino-cso-pedro",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:13:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:13",
+      "ultimo_rilevamento_utc": "2026-12-27T16:29:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:29",
       "temperatura": {
-        "attuale": 1.4,
-        "max": 2.7,
+        "attuale": 4.8,
+        "max": 4.8,
         "min": 0.4
       },
       "umidita": {
         "attuale": 97.0,
-        "max": 97.0,
+        "max": 98.0,
         "min": 97.0
       },
       "pressione": {
-        "attuale": 1017.7,
+        "attuale": 1015.8,
         "max": 1024.1,
-        "min": 1017.7
+        "min": 1015.1
       },
-      "rugiada": 1.1,
+      "rugiada": 4.4,
       "pioggia": {
         "oggi_mm": 0.2,
         "intensita_mm_h": 0.0,
@@ -210,7 +210,7 @@
       },
       "vento": {
         "velocita_kmh": 0.0,
-        "direzione": "NNW",
+        "direzione": "NW",
         "raffica_kmh": 6.4,
         "media_kmh": 0.7
       },
@@ -226,31 +226,31 @@
       "distanza_km": 11.5,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt675-stazione-meteorologica-di-caselle",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:16:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:16",
+      "ultimo_rilevamento_utc": "2026-12-27T16:28:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:28",
       "temperatura": {
-        "attuale": 1.6,
-        "max": 2.6,
+        "attuale": 5.1,
+        "max": 5.0,
         "min": 0.6
       },
       "umidita": {
-        "attuale": 95.0,
-        "max": 95.0,
+        "attuale": 96.0,
+        "max": 96.0,
         "min": 95.0
       },
       "pressione": {
-        "attuale": 1016.4,
+        "attuale": 1014.7,
         "max": 1023.0,
-        "min": 1016.4
+        "min": 1013.9
       },
-      "rugiada": 1.1,
+      "rugiada": 4.4,
       "pioggia": {
         "oggi_mm": 0.2,
         "intensita_mm_h": 0.0,
         "intensita_max_oggi_mm_h": 0.0
       },
       "vento": {
-        "velocita_kmh": 1.6,
+        "velocita_kmh": 0.0,
         "direzione": "WNW",
         "raffica_kmh": 9.7,
         "media_kmh": 1.5
@@ -267,34 +267,34 @@
       "distanza_km": 11.8,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt654-stazione-meteorologica-di-arcella-curiel",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:13:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:13",
+      "ultimo_rilevamento_utc": "2026-12-27T16:29:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:29",
       "temperatura": {
-        "attuale": 1.5,
-        "max": 2.8,
+        "attuale": 5.2,
+        "max": 5.2,
         "min": 0.8
       },
       "umidita": {
-        "attuale": 97.0,
-        "max": 97.0,
+        "attuale": 96.0,
+        "max": 98.0,
         "min": 96.0
       },
       "pressione": {
-        "attuale": 1019.1,
+        "attuale": 1017.3,
         "max": 1025.4,
-        "min": 1019.0
+        "min": 1016.4
       },
-      "rugiada": 1.1,
+      "rugiada": 4.6,
       "pioggia": {
         "oggi_mm": 0.2,
         "intensita_mm_h": 0.0,
         "intensita_max_oggi_mm_h": 0.0
       },
       "vento": {
-        "velocita_kmh": 1.6,
+        "velocita_kmh": 0.0,
         "direzione": "NW",
-        "raffica_kmh": 9.7,
-        "media_kmh": 2.3
+        "raffica_kmh": 12.9,
+        "media_kmh": 2.4
       },
       "sensori_non_a_norma": [],
       "dato_recente": true
@@ -308,32 +308,32 @@
       "distanza_km": 12.5,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt680-stazione-meteorologica-di-centro-teatro-verdi",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:15:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:15",
+      "ultimo_rilevamento_utc": "2026-12-27T16:15:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:15",
       "temperatura": {
-        "attuale": 1.7,
-        "max": 2.7,
+        "attuale": 5.1,
+        "max": 5.1,
         "min": 0.9
       },
       "umidita": {
-        "attuale": 97.0,
+        "attuale": 96.0,
         "max": 97.0,
         "min": 96.0
       },
       "pressione": {
-        "attuale": 1017.6,
+        "attuale": 1016.0,
         "max": 1024.2,
-        "min": 1017.6
+        "min": 1015.1
       },
-      "rugiada": 1.1,
+      "rugiada": 4.4,
       "pioggia": {
         "oggi_mm": 0.4,
         "intensita_mm_h": 0.0,
         "intensita_max_oggi_mm_h": 0.0
       },
       "vento": {
-        "velocita_kmh": 0.0,
-        "direzione": "NNE",
+        "velocita_kmh": 1.6,
+        "direzione": "NW",
         "raffica_kmh": 12.9,
         "media_kmh": 3.5
       },
@@ -349,33 +349,33 @@
       "distanza_km": 12.6,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt655-stazione-meteorologica-di-palestro-montecengio",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:15:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:15",
+      "ultimo_rilevamento_utc": "2026-12-27T16:30:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:30",
       "temperatura": {
-        "attuale": 1.6,
-        "max": 2.8,
+        "attuale": 5.2,
+        "max": 5.2,
         "min": 0.7
       },
       "umidita": {
-        "attuale": 98.0,
+        "attuale": 97.0,
         "max": 99.0,
         "min": 98.0
       },
       "pressione": {
-        "attuale": 1015.7,
+        "attuale": 1014.0,
         "max": 1022.4,
-        "min": 1015.7
+        "min": 1013.2
       },
-      "rugiada": 1.1,
+      "rugiada": 5.0,
       "pioggia": {
         "oggi_mm": 0.2,
         "intensita_mm_h": 0.0,
         "intensita_max_oggi_mm_h": 0.0
       },
       "vento": {
-        "velocita_kmh": 0.0,
-        "direzione": "N",
-        "raffica_kmh": 8.0,
+        "velocita_kmh": 1.6,
+        "direzione": "NW",
+        "raffica_kmh": 9.7,
         "media_kmh": 1.0
       },
       "sensori_non_a_norma": [],
@@ -390,11 +390,11 @@
       "distanza_km": 12.6,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt641-stazione-meteorologica-di-rustega",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:21:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:21",
+      "ultimo_rilevamento_utc": "2026-12-27T16:29:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:29",
       "temperatura": {
-        "attuale": 0.9,
-        "max": 1.8,
+        "attuale": 5.1,
+        "max": 5.0,
         "min": 0.0
       },
       "umidita": {
@@ -403,21 +403,21 @@
         "min": 99.0
       },
       "pressione": {
-        "attuale": 1017.6,
+        "attuale": 1015.9,
         "max": 1024.3,
-        "min": 1017.6
+        "min": 1015.1
       },
-      "rugiada": 0.8,
+      "rugiada": 5.0,
       "pioggia": {
         "oggi_mm": 0.2,
         "intensita_mm_h": 0.0,
         "intensita_max_oggi_mm_h": 0.0
       },
       "vento": {
-        "velocita_kmh": 0.0,
-        "direzione": "SW",
+        "velocita_kmh": 4.0,
+        "direzione": "N",
         "raffica_kmh": 9.7,
-        "media_kmh": 2.7
+        "media_kmh": 2.6
       },
       "sensori_non_a_norma": [],
       "dato_recente": true
@@ -431,34 +431,34 @@
       "distanza_km": 12.9,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt470-stazione-meteorologica-di-portello-dipartimento-icea",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:16:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:16",
+      "ultimo_rilevamento_utc": "2026-12-27T16:32:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:32",
       "temperatura": {
-        "attuale": 1.7,
-        "max": 2.9,
+        "attuale": 5.4,
+        "max": 5.3,
         "min": 0.9
       },
       "umidita": {
         "attuale": 92.0,
-        "max": 92.0,
+        "max": 93.0,
         "min": 91.0
       },
       "pressione": {
-        "attuale": 1016.8,
+        "attuale": 1015.0,
         "max": 1023.3,
-        "min": 1016.8
+        "min": 1014.2
       },
-      "rugiada": 0.6,
+      "rugiada": 4.4,
       "pioggia": {
         "oggi_mm": 0.2,
         "intensita_mm_h": 0.0,
         "intensita_max_oggi_mm_h": 0.0
       },
       "vento": {
-        "velocita_kmh": 0.0,
-        "direzione": "ENE",
+        "velocita_kmh": 1.6,
+        "direzione": "N",
         "raffica_kmh": 12.9,
-        "media_kmh": 1.9
+        "media_kmh": 2.2
       },
       "sensori_non_a_norma": [],
       "dato_recente": true
@@ -472,34 +472,34 @@
       "distanza_km": 13.1,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt080-stazione-meteorologica-di-santa-maria-di-sala",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:21:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:21",
+      "ultimo_rilevamento_utc": "2026-12-27T16:30:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:30",
       "temperatura": {
-        "attuale": 1.9,
-        "max": 2.8,
+        "attuale": 5.3,
+        "max": 5.4,
         "min": 0.8
       },
       "umidita": {
-        "attuale": 98.0,
-        "max": 98.0,
+        "attuale": 99.0,
+        "max": 99.0,
         "min": 97.0
       },
       "pressione": {
-        "attuale": 1016.2,
+        "attuale": 1014.5,
         "max": 1022.7,
-        "min": 1016.1
+        "min": 1013.6
       },
-      "rugiada": 1.7,
+      "rugiada": 5.2,
       "pioggia": {
         "oggi_mm": 0.2,
         "intensita_mm_h": 0.0,
         "intensita_max_oggi_mm_h": 0.0
       },
       "vento": {
-        "velocita_kmh": 3.3,
-        "direzione": "WSW",
+        "velocita_kmh": 3.7,
+        "direzione": "NW",
         "raffica_kmh": 11.1,
-        "media_kmh": 3.6
+        "media_kmh": 3.2
       },
       "sensori_non_a_norma": [],
       "dato_recente": true
@@ -513,34 +513,34 @@
       "distanza_km": 13.3,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt719-stazione-meteorologica-di-portello",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:16:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:16",
+      "ultimo_rilevamento_utc": "2026-12-27T16:32:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:32",
       "temperatura": {
-        "attuale": 2.0,
-        "max": 3.0,
+        "attuale": 6.0,
+        "max": 6.0,
         "min": 2.0
       },
       "umidita": {
-        "attuale": 5.0,
+        "attuale": 0.0,
         "max": 9.0,
-        "min": 5.0
+        "min": 1.0
       },
       "pressione": {
-        "attuale": 1018.0,
+        "attuale": 1016.4,
         "max": 1024.5,
-        "min": 1018.0
+        "min": 1015.5
       },
-      "rugiada": -34.0,
+      "rugiada": null,
       "pioggia": {
         "oggi_mm": 0.0,
         "intensita_mm_h": 0.0,
         "intensita_max_oggi_mm_h": 0.0
       },
       "vento": {
-        "velocita_kmh": 0.0,
-        "direzione": "NW",
-        "raffica_kmh": 10.0,
-        "media_kmh": 1.4
+        "velocita_kmh": 3.0,
+        "direzione": "WNW",
+        "raffica_kmh": 11.0,
+        "media_kmh": 1.5
       },
       "sensori_non_a_norma": [],
       "dato_recente": true
@@ -554,24 +554,24 @@
       "distanza_km": 13.4,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt216-stazione-meteorologica-di-tombolo",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:21:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:21",
+      "ultimo_rilevamento_utc": "2026-12-27T16:29:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:29",
       "temperatura": {
-        "attuale": 1.2,
-        "max": 1.3,
+        "attuale": 5.6,
+        "max": 5.9,
         "min": -0.4
       },
       "umidita": {
-        "attuale": 95.0,
+        "attuale": 91.0,
         "max": 95.0,
-        "min": 94.0
+        "min": 91.0
       },
       "pressione": {
-        "attuale": 1017.7,
+        "attuale": 1016.3,
         "max": 1024.3,
-        "min": 1017.6
+        "min": 1015.4
       },
-      "rugiada": 0.6,
+      "rugiada": 4.4,
       "pioggia": {
         "oggi_mm": 0.2,
         "intensita_mm_h": 0.0,
@@ -579,9 +579,9 @@
       },
       "vento": {
         "velocita_kmh": 0.0,
-        "direzione": "WSW",
+        "direzione": "NW",
         "raffica_kmh": 4.8,
-        "media_kmh": 0.3
+        "media_kmh": 0.2
       },
       "sensori_non_a_norma": [],
       "dato_recente": true
@@ -595,11 +595,11 @@
       "distanza_km": 14.5,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt657-stazione-meteorologica-di-basso-isonzo-arake",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:15:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:15",
+      "ultimo_rilevamento_utc": "2026-12-27T16:30:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:30",
       "temperatura": {
-        "attuale": 1.6,
-        "max": 2.6,
+        "attuale": 4.9,
+        "max": 4.8,
         "min": 0.7
       },
       "umidita": {
@@ -608,11 +608,11 @@
         "min": 97.0
       },
       "pressione": {
-        "attuale": 1018.0,
+        "attuale": 1016.2,
         "max": 1024.6,
-        "min": 1018.0
+        "min": 1015.3
       },
-      "rugiada": 1.1,
+      "rugiada": 4.4,
       "pioggia": {
         "oggi_mm": 0.2,
         "intensita_mm_h": 0.0,
@@ -620,9 +620,9 @@
       },
       "vento": {
         "velocita_kmh": 0.0,
-        "direzione": "NNW",
-        "raffica_kmh": 6.4,
-        "media_kmh": 0.4
+        "direzione": "NW",
+        "raffica_kmh": 8.0,
+        "media_kmh": 0.6
       },
       "sensori_non_a_norma": [],
       "dato_recente": true
@@ -636,24 +636,24 @@
       "distanza_km": 14.6,
       "url": "https://www.meteonetwork.eu/it/weather-station/vnt707-stazione-meteorologica-di-santa-croce-cinema-lux",
       "online": true,
-      "ultimo_rilevamento_utc": "2026-12-27T09:15:00Z",
-      "ultimo_rilevamento_locale": "27/12/2026 10:15",
+      "ultimo_rilevamento_utc": "2026-12-27T16:30:00Z",
+      "ultimo_rilevamento_locale": "27/12/2026 17:30",
       "temperatura": {
-        "attuale": 1.9,
-        "max": 2.9,
+        "attuale": 5.7,
+        "max": 5.5,
         "min": 1.1
       },
       "umidita": {
-        "attuale": 96.0,
+        "attuale": 91.0,
         "max": 96.0,
-        "min": 94.0
+        "min": 90.0
       },
       "pressione": {
-        "attuale": 1016.9,
+        "attuale": 1015.1,
         "max": 1023.3,
-        "min": 1016.8
+        "min": 1014.3
       },
-      "rugiada": 1.1,
+      "rugiada": 4.4,
       "pioggia": {
         "oggi_mm": 0.0,
         "intensita_mm_h": 0.0,
@@ -661,9 +661,9 @@
       },
       "vento": {
         "velocita_kmh": 0.0,
-        "direzione": "N",
+        "direzione": "WNW",
         "raffica_kmh": 8.0,
-        "media_kmh": 1.4
+        "media_kmh": 1.5
       },
       "sensori_non_a_norma": [],
       "dato_recente": true
